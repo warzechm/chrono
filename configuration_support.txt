@@ -1,0 +1,742 @@
+cmake -B ~/PROJECT_CHRONO_WORKTREE/build/peridynamics-experiments/debug/ -S ~/PROJECT_CHRONO_WORKTREE/peridynamics-experiments/ \
+         -DCMAKE_BUILD_TYPE="Debug" \
+	 -DCH_ENABLE_MODULE_IRRLICHT=ON \
+	 -DCH_ENABLE_MODULE_PERIDYNAMICS=ON \
+	 -DCH_ENABLE_MODULE_ROBOT_MODELS=OFF \
+	 -DCH_ENABLE_MODULE_POSTPROCESS=ON \
+-DCMAKE_INSTALL_PREFIX=$HOME/PROJECT_CHRONO_WORKTREE/build/peridynamics-experiments/debug/install
+	  
+
+
+
+
+
+
+List of options returned by -LAH:
+-- Cache values
+// Build benchmark tests
+BUILD_BENCHMARKING:BOOL=OFF
+
+// Build demo programs
+BUILD_DEMOS:BOOL=ON
+
+// Build demo programs for base Chrono module
+BUILD_DEMOS_BASE:BOOL=ON
+
+// Build socket communication demo programs
+BUILD_DEMOS_COSIMULATION:BOOL=ON
+
+// Build demo programs for FEA
+BUILD_DEMOS_FEA:BOOL=ON
+
+// Build robot demo programs
+BUILD_DEMOS_ROBOT:BOOL=ON
+
+// Build using shared libraries
+BUILD_SHARED_LIBS:BOOL=ON
+
+// Build the testing tree.
+BUILD_TESTING:BOOL=OFF
+
+// Chrono CUDA architectures
+CHRONO_CUDA_ARCHITECTURES:STRING=50-real;60-real;70-real;80-real;90
+
+// Also look for HIP targeting NVIDIA hardware (requires CMake >= 3.28)
+CHRONO_ENABLE_HIP_ON_NVIDIA:BOOL=ON
+
+// Preferred GPU backend when a module could use either: AUTO, CUDA, HIP
+CHRONO_GPU_BACKEND:STRING=AUTO
+
+// GPU hardware vendor to build for: AUTO, NVIDIA, AMD, NONE
+CHRONO_GPU_VENDOR:STRING=AUTO
+
+// Chrono HIP architectures
+CHRONO_HIP_ARCHITECTURES:STRING=
+
+// Minimum HIP version required by Chrono
+CHRONO_HIP_MIN_VERSION:STRING=5.7.0
+
+// Explicit ROCm root for HIP builds
+CHRONO_ROCM_ROOT:PATH=
+
+// Treat an unsatisfiable GPU requirement for an explicitly enabled module as a fatal error
+CHRONO_STRICT_MODULE_REQUIREMENTS:BOOL=OFF
+
+// Enable HDF5 support
+CH_ENABLE_HDF5:BOOL=OFF
+
+// Enable the Chrono Cascade module
+CH_ENABLE_MODULE_CASCADE:BOOL=OFF
+
+// Enable the Chrono CSharp module
+CH_ENABLE_MODULE_CSHARP:BOOL=OFF
+
+// Enable the Chrono::DEM module
+CH_ENABLE_MODULE_DEM:BOOL=OFF
+
+// Enable the Chrono FEA module
+CH_ENABLE_MODULE_FEA:BOOL=ON
+
+// Enable the Chrono FEA-MULTIPHYSICS module
+CH_ENABLE_MODULE_FEA_MULTIPHYSICS:BOOL=ON
+
+// Enable the Chrono::FMI module
+CH_ENABLE_MODULE_FMI:BOOL=OFF
+
+// Enable the Chrono FSI module
+CH_ENABLE_MODULE_FSI:BOOL=OFF
+
+// Enable the Chrono Irrlicht module
+CH_ENABLE_MODULE_IRRLICHT:BOOL=OFF
+
+// Enable the Chrono Modal module
+CH_ENABLE_MODULE_MODAL:BOOL=OFF
+
+// Enable the Chrono Multicore module
+CH_ENABLE_MODULE_MULTICORE:BOOL=OFF
+
+// Enable the Chrono MUMPS module
+CH_ENABLE_MODULE_MUMPS:BOOL=OFF
+
+// Enable the Chrono PardisoMKL module
+CH_ENABLE_MODULE_PARDISO_MKL:BOOL=OFF
+
+// Enable the Chrono Parsers module
+CH_ENABLE_MODULE_PARSERS:BOOL=OFF
+
+// Enable the Chrono Peridynamics module
+CH_ENABLE_MODULE_PERIDYNAMICS:BOOL=OFF
+
+// Enable the Chrono Postprocess module
+CH_ENABLE_MODULE_POSTPROCESS:BOOL=OFF
+
+// Enable the Chrono preCICE module
+CH_ENABLE_MODULE_PRECICE:BOOL=OFF
+
+// Enable the Chrono Python module
+CH_ENABLE_MODULE_PYTHON:BOOL=OFF
+
+// Build the Chrono robot models library
+CH_ENABLE_MODULE_ROBOT_MODELS:BOOL=ON
+
+// Enable the Chrono::ROS module
+CH_ENABLE_MODULE_ROS:BOOL=OFF
+
+// Enable the Chrono Sensor module
+CH_ENABLE_MODULE_SENSOR:BOOL=OFF
+
+// Enable the SynChrono module
+CH_ENABLE_MODULE_SYNCHRONO:BOOL=OFF
+
+// Enable the Chrono Vehicle module
+CH_ENABLE_MODULE_VEHICLE:BOOL=OFF
+
+// Build the Chrono vehicle models library
+CH_ENABLE_MODULE_VEHICLE_MODELS:BOOL=FALSE
+
+// Enable the Chrono VSG module
+CH_ENABLE_MODULE_VSG:BOOL=OFF
+
+// Enable OpenMP support in Chrono
+CH_ENABLE_OPENMP:BOOL=ON
+
+// Enable YAML support
+CH_ENABLE_YAML:BOOL=ON
+
+// Suppress compiler warnings from third-party code
+CH_SUPPRESS_EXTERNAL_WARNINGS:BOOL=ON
+
+// Compile Chrono with double precision support in Bullet
+CH_USE_BULLET_DOUBLE:BOOL=OFF
+
+// Compile Chrono with OpenMP support in Bullet
+CH_USE_BULLET_OPENMP:BOOL=ON
+
+// Enable use of SIMD if supported (SSE, AVX, NEON)
+CH_USE_SIMD:BOOL=ON
+
+// Path to a program.
+CMAKE_ADDR2LINE:FILEPATH=/usr/bin/addr2line
+
+// Path to a program.
+CMAKE_AR:FILEPATH=/usr/bin/ar
+
+// Choose the type of build, options are: None Debug Release RelWithDebInfo MinSizeRel ...
+CMAKE_BUILD_TYPE:STRING=
+
+// Enable/Disable color output during build.
+CMAKE_COLOR_MAKEFILE:BOOL=ON
+
+// CUDA architectures
+CMAKE_CUDA_ARCHITECTURES:STRING=75-real;80-real;90
+
+// CUDA compiler
+CMAKE_CUDA_COMPILER:STRING=/usr/local/cuda-12.8/bin/nvcc
+
+// Flags used by the CUDA compiler during all build types.
+CMAKE_CUDA_FLAGS:STRING=
+
+// Flags used by the CUDA compiler during DEBUG builds.
+CMAKE_CUDA_FLAGS_DEBUG:STRING=-g
+
+// Flags used by the CUDA compiler during MINSIZEREL builds.
+CMAKE_CUDA_FLAGS_MINSIZEREL:STRING=-O1 -DNDEBUG
+
+// Flags used by the CUDA compiler during RELEASE builds.
+CMAKE_CUDA_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+
+// Flags used by the CUDA compiler during RELWITHDEBINFO builds.
+CMAKE_CUDA_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
+
+// CXX compiler
+CMAKE_CXX_COMPILER:FILEPATH=/usr/bin/c++
+
+// A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler
+CMAKE_CXX_COMPILER_AR:FILEPATH=/usr/bin/gcc-ar-13
+
+// A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler
+CMAKE_CXX_COMPILER_RANLIB:FILEPATH=/usr/bin/gcc-ranlib-13
+
+// Flags used by the CXX compiler during all build types.
+CMAKE_CXX_FLAGS:STRING=
+
+// Flags used by the CXX compiler during DEBUG builds.
+CMAKE_CXX_FLAGS_DEBUG:STRING=-g
+
+// Flags used by the CXX compiler during MINSIZEREL builds.
+CMAKE_CXX_FLAGS_MINSIZEREL:STRING=-Os -DNDEBUG
+
+// Flags used by the CXX compiler during RELEASE builds.
+CMAKE_CXX_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+
+// Flags used by the CXX compiler during RELWITHDEBINFO builds.
+CMAKE_CXX_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
+
+// C compiler
+CMAKE_C_COMPILER:FILEPATH=/usr/bin/cc
+
+// A wrapper around 'ar' adding the appropriate '--plugin' option for the GCC compiler
+CMAKE_C_COMPILER_AR:FILEPATH=/usr/bin/gcc-ar-13
+
+// A wrapper around 'ranlib' adding the appropriate '--plugin' option for the GCC compiler
+CMAKE_C_COMPILER_RANLIB:FILEPATH=/usr/bin/gcc-ranlib-13
+
+// Flags used by the C compiler during all build types.
+CMAKE_C_FLAGS:STRING=
+
+// Flags used by the C compiler during DEBUG builds.
+CMAKE_C_FLAGS_DEBUG:STRING=-g
+
+// Flags used by the C compiler during MINSIZEREL builds.
+CMAKE_C_FLAGS_MINSIZEREL:STRING=-Os -DNDEBUG
+
+// Flags used by the C compiler during RELEASE builds.
+CMAKE_C_FLAGS_RELEASE:STRING=-O3 -DNDEBUG
+
+// Flags used by the C compiler during RELWITHDEBINFO builds.
+CMAKE_C_FLAGS_RELWITHDEBINFO:STRING=-O2 -g -DNDEBUG
+
+// Path to a program.
+CMAKE_DLLTOOL:FILEPATH=CMAKE_DLLTOOL-NOTFOUND
+
+// Flags used by the linker during all build types.
+CMAKE_EXE_LINKER_FLAGS:STRING=
+
+// Flags used by the linker during DEBUG builds.
+CMAKE_EXE_LINKER_FLAGS_DEBUG:STRING=
+
+// Flags used by the linker during MINSIZEREL builds.
+CMAKE_EXE_LINKER_FLAGS_MINSIZEREL:STRING=
+
+// Flags used by the linker during RELEASE builds.
+CMAKE_EXE_LINKER_FLAGS_RELEASE:STRING=
+
+// Flags used by the linker during RELWITHDEBINFO builds.
+CMAKE_EXE_LINKER_FLAGS_RELWITHDEBINFO:STRING=
+
+// Enable/Disable output of compile commands during generation.
+CMAKE_EXPORT_COMPILE_COMMANDS:BOOL=
+
+// User executables (bin)
+CMAKE_INSTALL_BINDIR:PATH=bin
+
+// Read-only architecture-independent data (DATAROOTDIR)
+CMAKE_INSTALL_DATADIR:PATH=
+
+// Read-only architecture-independent data root (share)
+CMAKE_INSTALL_DATAROOTDIR:PATH=share
+
+// Documentation root (DATAROOTDIR/doc/PROJECT_NAME)
+CMAKE_INSTALL_DOCDIR:PATH=
+
+// C header files (include)
+CMAKE_INSTALL_INCLUDEDIR:PATH=include
+
+// Info documentation (DATAROOTDIR/info)
+CMAKE_INSTALL_INFODIR:PATH=
+
+// Object code libraries (lib)
+CMAKE_INSTALL_LIBDIR:PATH=lib
+
+// Program executables (libexec)
+CMAKE_INSTALL_LIBEXECDIR:PATH=libexec
+
+// Locale-dependent data (DATAROOTDIR/locale)
+CMAKE_INSTALL_LOCALEDIR:PATH=
+
+// Modifiable single-machine data (var)
+CMAKE_INSTALL_LOCALSTATEDIR:PATH=var
+
+// Man documentation (DATAROOTDIR/man)
+CMAKE_INSTALL_MANDIR:PATH=
+
+// C header files for non-gcc (/usr/include)
+CMAKE_INSTALL_OLDINCLUDEDIR:PATH=/usr/include
+
+// Install path prefix, prepended onto install directories.
+CMAKE_INSTALL_PREFIX:PATH=/usr/local
+
+// Run-time variable data (LOCALSTATEDIR/run)
+CMAKE_INSTALL_RUNSTATEDIR:PATH=
+
+// System admin executables (sbin)
+CMAKE_INSTALL_SBINDIR:PATH=sbin
+
+// Modifiable architecture-independent data (com)
+CMAKE_INSTALL_SHAREDSTATEDIR:PATH=com
+
+// Read-only single-machine data (etc)
+CMAKE_INSTALL_SYSCONFDIR:PATH=etc
+
+// Path to a program.
+CMAKE_LINKER:FILEPATH=/usr/bin/ld
+
+// Path to a program.
+CMAKE_MAKE_PROGRAM:FILEPATH=/usr/bin/gmake
+
+// Flags used by the linker during the creation of modules during all build types.
+CMAKE_MODULE_LINKER_FLAGS:STRING=
+
+// Flags used by the linker during the creation of modules during DEBUG builds.
+CMAKE_MODULE_LINKER_FLAGS_DEBUG:STRING=
+
+// Flags used by the linker during the creation of modules during MINSIZEREL builds.
+CMAKE_MODULE_LINKER_FLAGS_MINSIZEREL:STRING=
+
+// Flags used by the linker during the creation of modules during RELEASE builds.
+CMAKE_MODULE_LINKER_FLAGS_RELEASE:STRING=
+
+// Flags used by the linker during the creation of modules during RELWITHDEBINFO builds.
+CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO:STRING=
+
+// Path to a program.
+CMAKE_NM:FILEPATH=/usr/bin/nm
+
+// Path to a program.
+CMAKE_OBJCOPY:FILEPATH=/usr/bin/objcopy
+
+// Path to a program.
+CMAKE_OBJDUMP:FILEPATH=/usr/bin/objdump
+
+// Path to a program.
+CMAKE_RANLIB:FILEPATH=/usr/bin/ranlib
+
+// Path to a program.
+CMAKE_READELF:FILEPATH=/usr/bin/readelf
+
+// Flags used by the linker during the creation of shared libraries during all build types.
+CMAKE_SHARED_LINKER_FLAGS:STRING=
+
+// Flags used by the linker during the creation of shared libraries during DEBUG builds.
+CMAKE_SHARED_LINKER_FLAGS_DEBUG:STRING=
+
+// Flags used by the linker during the creation of shared libraries during MINSIZEREL builds.
+CMAKE_SHARED_LINKER_FLAGS_MINSIZEREL:STRING=
+
+// Flags used by the linker during the creation of shared libraries during RELEASE builds.
+CMAKE_SHARED_LINKER_FLAGS_RELEASE:STRING=
+
+// Flags used by the linker during the creation of shared libraries during RELWITHDEBINFO builds.
+CMAKE_SHARED_LINKER_FLAGS_RELWITHDEBINFO:STRING=
+
+// If set, runtime paths are not added when installing shared libraries, but are added when building.
+CMAKE_SKIP_INSTALL_RPATH:BOOL=NO
+
+// If set, runtime paths are not added when using shared libraries.
+CMAKE_SKIP_RPATH:BOOL=NO
+
+// Flags used by the linker during the creation of static libraries during all build types.
+CMAKE_STATIC_LINKER_FLAGS:STRING=
+
+// Flags used by the linker during the creation of static libraries during DEBUG builds.
+CMAKE_STATIC_LINKER_FLAGS_DEBUG:STRING=
+
+// Flags used by the linker during the creation of static libraries during MINSIZEREL builds.
+CMAKE_STATIC_LINKER_FLAGS_MINSIZEREL:STRING=
+
+// Flags used by the linker during the creation of static libraries during RELEASE builds.
+CMAKE_STATIC_LINKER_FLAGS_RELEASE:STRING=
+
+// Flags used by the linker during the creation of static libraries during RELWITHDEBINFO builds.
+CMAKE_STATIC_LINKER_FLAGS_RELWITHDEBINFO:STRING=
+
+// Path to a program.
+CMAKE_STRIP:FILEPATH=/usr/bin/strip
+
+// Path to a program.
+CMAKE_TAPI:FILEPATH=CMAKE_TAPI-NOTFOUND
+
+// If this value is on, makefiles will be generated without the .SILENT directive, and all commands will be echoed to the console during the make.  This is useful for debugging only. With Visual Studio IDE projects all commands are done without /nologo.
+CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
+
+// Path to a file.
+CUDAToolkit_CUPTI_INCLUDE_DIR:PATH=/usr/local/cuda-12.8/targets/x86_64-linux/include
+
+// Path to a library.
+CUDAToolkit_rt_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/librt.a
+
+// Path to a library.
+CUDA_CUDART:FILEPATH=/usr/local/cuda-12.8/lib64/libcudart.so
+
+// Path to a library.
+CUDA_OpenCL_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libOpenCL.so
+
+// Path to a library.
+CUDA_cuFile_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufile.so
+
+// Path to a library.
+CUDA_cuFile_rdma_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufile_rdma.so
+
+// Path to a library.
+CUDA_cuFile_rdma_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufile_rdma_static.a
+
+// Path to a library.
+CUDA_cuFile_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufile_static.a
+
+// Path to a library.
+CUDA_cublasLt_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublasLt.so
+
+// Path to a library.
+CUDA_cublasLt_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublasLt_static.a
+
+// Path to a library.
+CUDA_cublas_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublas.so
+
+// Path to a library.
+CUDA_cublas_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcublas_static.a
+
+// Path to a library.
+CUDA_cuda_driver_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/stubs/libcuda.so
+
+// Path to a library.
+CUDA_cudart_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcudart.so
+
+// Path to a library.
+CUDA_cudart_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcudart_static.a
+
+// Path to a library.
+CUDA_cudla_LIBRARY:FILEPATH=CUDA_cudla_LIBRARY-NOTFOUND
+
+// Path to a library.
+CUDA_cufft_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufft.so
+
+// Path to a library.
+CUDA_cufft_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufft_static.a
+
+// Path to a library.
+CUDA_cufft_static_nocallback_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufft_static_nocallback.a
+
+// Path to a library.
+CUDA_cufftw_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufftw.so
+
+// Path to a library.
+CUDA_cufftw_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcufftw_static.a
+
+// Path to a library.
+CUDA_culibos_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libculibos.a
+
+// Path to a library.
+CUDA_cupti_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcupti.so
+
+// Path to a library.
+CUDA_cupti_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcupti_static.a
+
+// Path to a library.
+CUDA_curand_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcurand.so
+
+// Path to a library.
+CUDA_curand_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcurand_static.a
+
+// Path to a library.
+CUDA_cusolver_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusolver.so
+
+// Path to a library.
+CUDA_cusolver_lapack_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusolver_lapack_static.a
+
+// Path to a library.
+CUDA_cusolver_metis_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusolver_metis_static.a
+
+// Path to a library.
+CUDA_cusolver_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusolver_static.a
+
+// Path to a library.
+CUDA_cusparse_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusparse.so
+
+// Path to a library.
+CUDA_cusparse_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libcusparse_static.a
+
+// Path to a library.
+CUDA_nppc_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppc.so
+
+// Path to a library.
+CUDA_nppc_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppc_static.a
+
+// Path to a library.
+CUDA_nppial_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppial.so
+
+// Path to a library.
+CUDA_nppial_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppial_static.a
+
+// Path to a library.
+CUDA_nppicc_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppicc.so
+
+// Path to a library.
+CUDA_nppicc_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppicc_static.a
+
+// Path to a library.
+CUDA_nppicom_LIBRARY:FILEPATH=CUDA_nppicom_LIBRARY-NOTFOUND
+
+// Path to a library.
+CUDA_nppicom_static_LIBRARY:FILEPATH=CUDA_nppicom_static_LIBRARY-NOTFOUND
+
+// Path to a library.
+CUDA_nppidei_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppidei.so
+
+// Path to a library.
+CUDA_nppidei_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppidei_static.a
+
+// Path to a library.
+CUDA_nppif_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppif.so
+
+// Path to a library.
+CUDA_nppif_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppif_static.a
+
+// Path to a library.
+CUDA_nppig_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppig.so
+
+// Path to a library.
+CUDA_nppig_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppig_static.a
+
+// Path to a library.
+CUDA_nppim_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppim.so
+
+// Path to a library.
+CUDA_nppim_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppim_static.a
+
+// Path to a library.
+CUDA_nppist_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppist.so
+
+// Path to a library.
+CUDA_nppist_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppist_static.a
+
+// Path to a library.
+CUDA_nppisu_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppisu.so
+
+// Path to a library.
+CUDA_nppisu_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppisu_static.a
+
+// Path to a library.
+CUDA_nppitc_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppitc.so
+
+// Path to a library.
+CUDA_nppitc_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnppitc_static.a
+
+// Path to a library.
+CUDA_npps_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnpps.so
+
+// Path to a library.
+CUDA_npps_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnpps_static.a
+
+// Path to a library.
+CUDA_nvJitLink_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvJitLink.so
+
+// Path to a library.
+CUDA_nvJitLink_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvJitLink_static.a
+
+// Path to a library.
+CUDA_nvToolsExt_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvToolsExt.so
+
+// Path to a library.
+CUDA_nvgraph_LIBRARY:FILEPATH=CUDA_nvgraph_LIBRARY-NOTFOUND
+
+// Path to a library.
+CUDA_nvgraph_static_LIBRARY:FILEPATH=CUDA_nvgraph_static_LIBRARY-NOTFOUND
+
+// Path to a library.
+CUDA_nvjpeg_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvjpeg.so
+
+// Path to a library.
+CUDA_nvjpeg_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvjpeg_static.a
+
+// Path to a library.
+CUDA_nvml_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/stubs/libnvidia-ml.so
+
+// Path to a library.
+CUDA_nvperf_host_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvperf_host.so
+
+// Path to a library.
+CUDA_nvperf_host_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvperf_host_static.a
+
+// Path to a library.
+CUDA_nvperf_target_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvperf_target.so
+
+// Path to a library.
+CUDA_nvptxcompiler_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvptxcompiler_static.a
+
+// Path to a library.
+CUDA_nvrtc_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvrtc.so
+
+// Path to a library.
+CUDA_nvrtc_builtins_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvrtc-builtins.so
+
+// Path to a library.
+CUDA_nvrtc_builtins_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvrtc-builtins_static.a
+
+// Path to a library.
+CUDA_nvrtc_static_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libnvrtc_static.a
+
+// Path to a library.
+CUDA_pcsamplingutil_LIBRARY:FILEPATH=/usr/local/cuda-12.8/targets/x86_64-linux/lib/libpcsamplingutil.so
+
+// Path to a file.
+EIGEN3_INCLUDE_DIR:PATH=/usr/include/eigen3
+
+// The directory containing a CMake configuration file for Eigen3.
+Eigen3_DIR:PATH=Eigen3_DIR-NOTFOUND
+
+// Directory under which to collect all populated content
+FETCHCONTENT_BASE_DIR:PATH=/home/mariusz/PROJECT_CHRONO_WORKTREE/build/peridynamics-experiments/debug/_deps
+
+// Disables all attempts to download or update content and assumes source dirs already exist
+FETCHCONTENT_FULLY_DISCONNECTED:BOOL=OFF
+
+// Enables QUIET option for all content population
+FETCHCONTENT_QUIET:BOOL=ON
+
+// When not empty, overrides where to find pre-populated content for yaml-cpp
+FETCHCONTENT_SOURCE_DIR_YAML-CPP:PATH=
+
+// Enables UPDATE_DISCONNECTED behavior for all content population
+FETCHCONTENT_UPDATES_DISCONNECTED:BOOL=OFF
+
+// Enables UPDATE_DISCONNECTED behavior just for population of yaml-cpp
+FETCHCONTENT_UPDATES_DISCONNECTED_YAML-CPP:BOOL=OFF
+
+// Executable for running MPI programs.
+MPIEXEC_EXECUTABLE:FILEPATH=/usr/bin/mpiexec
+
+// Maximum number of processors available to run MPI applications.
+MPIEXEC_MAX_NUMPROCS:STRING=24
+
+// Flag used by MPI to specify the number of processes for mpiexec; the next option will be the number of processes.
+MPIEXEC_NUMPROC_FLAG:STRING=-n
+
+// These flags will be placed after all flags passed to mpiexec.
+MPIEXEC_POSTFLAGS:STRING=
+
+// These flags will be directly before the executable that is being run by mpiexec.
+MPIEXEC_PREFLAGS:STRING=
+
+// MPI CXX additional include directories
+MPI_CXX_ADDITIONAL_INCLUDE_DIRS:STRING=
+
+// MPI compiler for CXX
+MPI_CXX_COMPILER:FILEPATH=/usr/bin/mpicxx
+
+// MPI CXX compiler wrapper include directories
+MPI_CXX_COMPILER_INCLUDE_DIRS:STRING=/usr/lib/x86_64-linux-gnu/openmpi/include;/usr/lib/x86_64-linux-gnu/openmpi/include/openmpi
+
+// MPI CXX compilation definitions
+MPI_CXX_COMPILE_DEFINITIONS:STRING=
+
+// MPI CXX compilation options
+MPI_CXX_COMPILE_OPTIONS:STRING=
+
+// Path to a file.
+MPI_CXX_HEADER_DIR:PATH=/usr/lib/x86_64-linux-gnu/openmpi/include
+
+// MPI CXX libraries to link against
+MPI_CXX_LIB_NAMES:STRING=mpi_cxx;mpi
+
+// MPI CXX linker flags
+MPI_CXX_LINK_FLAGS:STRING=
+
+// If true, the MPI-2 C++ bindings are disabled using definitions.
+MPI_CXX_SKIP_MPICXX:BOOL=OFF
+
+// Location of the mpi library for MPI
+MPI_mpi_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/openmpi/lib/libmpi.so
+
+// Location of the mpi_cxx library for MPI
+MPI_mpi_cxx_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/openmpi/lib/libmpi_cxx.so
+
+// CXX compiler flags for OpenMP parallelization
+OpenMP_CXX_FLAGS:STRING=-fopenmp
+
+// CXX compiler libraries for OpenMP parallelization
+OpenMP_CXX_LIB_NAMES:STRING=gomp;pthread
+
+// C compiler flags for OpenMP parallelization
+OpenMP_C_FLAGS:STRING=-fopenmp
+
+// C compiler libraries for OpenMP parallelization
+OpenMP_C_LIB_NAMES:STRING=gomp;pthread
+
+// Path to the gomp library for OpenMP
+OpenMP_gomp_LIBRARY:FILEPATH=/usr/lib/gcc/x86_64-linux-gnu/13/libgomp.so
+
+// Path to the pthread library for OpenMP
+OpenMP_pthread_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libpthread.a
+
+// Arguments to supply to pkg-config
+PKG_CONFIG_ARGN:STRING=
+
+// pkg-config executable
+PKG_CONFIG_EXECUTABLE:FILEPATH=/usr/bin/pkg-config
+
+// Thrust headers
+THRUST_INCLUDE_DIR:PATH=/usr/local/cuda-12.8/include
+
+// Build using ccache compiler driver
+USE_CCACHE:BOOL=OFF
+
+// Build yaml-cpp shared library
+YAML_BUILD_SHARED_LIBS:BOOL=ON
+
+// Enable yaml-cpp contrib in library
+YAML_CPP_BUILD_CONTRIB:BOOL=ON
+
+// Enable parse tools
+YAML_CPP_BUILD_TOOLS:BOOL=OFF
+
+// Disable uninstallation of yaml-cpp
+YAML_CPP_DISABLE_UNINSTALL:BOOL=OFF
+
+// Format source
+YAML_CPP_FORMAT_SOURCE:BOOL=OFF
+
+// Enable generation of yaml-cpp install targets
+YAML_CPP_INSTALL:BOOL=OFF
+
+// Path to install the CMake package to
+YAML_CPP_INSTALL_CMAKEDIR:STRING=lib/cmake/yaml-cpp
+
+// Use Position-Independent Code 
+YAML_ENABLE_PIC:BOOL=ON
+
+// Use system googletest if found
+YAML_USE_SYSTEM_GTEST:BOOL=OFF
+
+// Path to a program.
+_chrono_rocminfo:FILEPATH=_chrono_rocminfo-NOTFOUND
+
